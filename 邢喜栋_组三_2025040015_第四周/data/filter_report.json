@@ -1,0 +1,28 @@
+{
+  "raw_valid_beams": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "filtered_valid_beams": [
+    0
+  ],
+  "removed": [
+    {
+      "beam": 1,
+      "reason": "小于最小量程 0.2 m",
+      "value": 0.1
+    },
+    {
+      "beam": 2,
+      "reason": "缺测/非有限值(null/NaN/inf)",
+      "value": null
+    },
+    {
+      "beam": 3,
+      "reason": "大于最大量程 5.0 m",
+      "value": 6.5
+    }
+  ]
+}
